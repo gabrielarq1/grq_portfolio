@@ -1,0 +1,17 @@
+{
+  "hash": "f04a1d5793dbe915355c05822681cefa",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\nname: Gabriela\nsurname: Raygoza Quintero\nposition: \"Digital Marketing Graduate Student | Bilingual Marketing Professional\"\nphone: \"+1 (909) 546-9672\"\nemail: \"g.raygozaquintero@gmail.com\"\nlinkedin: gxbrielxrq\ndate: \"December 2026\"\noutput:\n  vitae::latexcv:\n    theme: classic\n---\n\n\n\n# Professional Summary\n\nDigital Marketing graduate student at California State Polytechnic University, Pomona, and emerging bilingual marketing professional. Passionate about community empowerment, inclusive marketing, and building meaningful connections with diverse audiences. Brings experience in digital outreach, event support, customer engagement, and student services.\n\n# Skills\n\n- **Marketing:** Digital marketing, email marketing, social media marketing, marketing material creation, event planning\\\n- **Tools & Technologies:** HTML, Quarto, R, RStudio, Microsoft Office, POS\\\n- **Languages:** English and Spanish\n\n# Education\n\n\n::: {.cell}\n::: {.cell-output .cell-output-stdout}\n\n```\n# A tibble: 2 × 5\n  what                                 when                   with   where why  \n  <chr>                                <chr>                  <chr>  <chr> <lis>\n1 Master of Science, Digital Marketing August 2026 – 2027     Singe… Cali… <chr>\n2 Bachelor of Arts                     August 2021 – May 2026 Colle… Cali… <chr>\n```\n\n\n:::\n:::\n\n\n# Work Experience\n\n\n::: {.cell}\n::: {.cell-output .cell-output-stdout}\n\n```\n# A tibble: 9 × 5\n  what                                     when               with  where why   \n  <chr>                                    <chr>              <chr> <chr> <list>\n1 Prestige Beauty Advisor                  November 2023 – P… Ulta… <NA>  <list>\n2 Temporary Personal Account Advisor       July 2026 – Octob… Chaf… <NA>  <list>\n3 Program and Technology Support Assistant March 2025 – May … Proj… <NA>  <list>\n4 Peer Mentor                              March 2024 – Marc… Pers… <NA>  <list>\n5 Apple Campus Leader                      May 2023 – May 20… Apple <NA>  <list>\n6 Lead Tour Ambassador                     August 2021 – Oct… Recr… <NA>  <list>\n7 Outreach Call Center Representative      January 2022 – Fe… Cali… <NA>  <list>\n8 Samsung College Program Ambassador       August 2022 – Dec… Yout… <NA>  <list>\n9 Fulfillment Center Warehouse Associate   June 2022 – Augus… Amaz… <NA>  <list>\n```\n\n\n:::\n:::\n\n",
+    "supporting": [
+      "Resume_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

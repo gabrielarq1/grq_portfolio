@@ -1,0 +1,238 @@
+---
+title: "Case 31: Understanding Credit Union Members"
+subtitle: "Customer insight and survey analysis | IBM 6500"
+author: "Gabriela Raygoza Quintero"
+institute: "Cal Poly Pomona"
+date: "Fall 2026"
+format:
+  revealjs:
+    theme: moon
+    width: 1600
+    height: 900
+    footer: "IBM 6500 | Case 31 | Employees Federal Credit Union"
+    transition: slide
+    transition-speed: default
+    slide-number: true
+    scrollable: true
+    smaller: true
+    embed-resources: true
+    toc: true
+    toc-depth: 1
+    css: case31-slides.css
+execute:
+  echo: false
+  warning: false
+  message: false
+  freeze: auto
+---
+
+```{r}
+#| label: setup
+#| include: false
+
+library(tidyverse)
+library(gt)
+library(scales)
+
+employee <- tribble(
+  ~measure, ~n, ~mean, ~sd,
+  "Courtesy", 128, 4.35, 0.66,
+  "Helpfulness", 128, 4.31, 0.70,
+  "Professionalism", 128, 4.08, 0.66,
+  "Availability", 128, 4.08, 0.79
+)
+
+awareness <- tribble(
+  ~service, ~used, ~aware_not_used, ~unaware,
+  "Master credit card", 43.8, 44.5, 11.7,
+  "Signature loans", 14.8, 81.2, 3.9,
+  "New car loans", 18.8, 77.3, 3.9,
+  "Older model car loans", 9.4, 64.8, 25.8,
+  "Household goods loans", 8.6, 62.5, 28.9,
+  "Recreational loans", 10.2, 46.9, 43.0,
+  "Share-collateralized loan", 1.6, 44.5, 53.9,
+  "IRA loans", 3.1, 35.9, 60.9
+) |>
+  pivot_longer(c(used, aware_not_used, unaware), names_to = "status", values_to = "percent") |>
+  mutate(status = recode(status,
+    used = "Aware and used",
+    aware_not_used = "Aware, not used",
+    unaware = "Unaware"
+  )) |>
+  mutate(status = factor(status, levels = c("Aware and used", "Aware, not used", "Unaware")))
+
+needs <- tribble(
+  ~awareness, ~n, ~mean,
+  "Aware and used", 83, 3.63,
+  "Aware, not used", 32, 3.72,
+  "Unaware", 13, 3.08
+)
+```
+
+## At a glance
+
+### Employees Federal Credit Union \| Case 31
+
+**Business question:** What does a member survey suggest about service awareness, employee service, and member needs?
+
+**Data:** Case 31 survey; the analysis tables report up to **128 respondents** for the measures shown.
+
+**Analysis:** Descriptive summaries, scale reliability, group comparisons, and hypothesis tests.
+
+> Portfolio case study based on IBM 6500 Case 31 analysis. Findings below are reported in the November 29, 2026 analysis-table HTML.
+
+## Questions and analysis plan
+
+### What did the survey analysis examine?
+
+::: incremental
+- **R3:** How do members rate employee courtesy, helpfulness, professionalism, and availability?
+- **R4:** Do selected employee or operations ratings differ by residence near headquarters?
+- **R5:** How aware are members of the credit union's services, and which do they use?
+- **H1:** Does perceived service fit vary by awareness/use of regular share accounts?
+- **H2:** Do two ratings of credit-union loan rates differ?
+:::
+
+## Data and preparation
+
+### Building an analysis-ready survey file
+
+The source analysis imported the Case 31 SPSS survey and prepared analysis variables for interpretation.
+
+::::: columns
+::: {.column width="50%"}
+**Preparation decisions**
+
+- Recode special “No Opinion” responses as missing for the specified ratings.
+- Reverse-code selected items so score direction is consistent.
+- Group residence as headquarters area or outside headquarters area.
+- Calculate the four-item employee proficiency mean.
+:::
+
+::: {.column width="50%"}
+**Measures used here**
+
+- Employee ratings: q3–q6.
+- Service awareness/use: q13–q26.
+- Residence group: q38.
+- Member needs: q33.
+- Loan-rate opinion and comparison: q8 and q30.
+:::
+:::::
+
+## Employee service
+
+### Members rated employees favorably
+
+The four employee proficiency items formed a consistent scale (**Cronbach's α = 0.87; n = 128**). The composite mean was **4.21/5** (SD = 0.59), above the neutral midpoint of 3, *t*(127) = 22.95, *p* \< .001.
+
+```{r}
+#| label: employee-chart
+#| fig-cap: Member ratings of employee proficiency items (1 to 5 scale)
+#| fig-width: 9
+#| fig-height: 5
+
+employee |>
+  mutate(measure = fct_reorder(measure, mean)) |>
+  ggplot(aes(mean, measure)) +
+  geom_col(fill = "red", width = .68) +
+  geom_text(aes(label = sprintf("%.2f", mean)), hjust = -0.18, size = 5) +
+  scale_x_continuous(limits = c(0, 5.5), breaks = 0:5) +
+  labs(x = "Mean rating (1 = low, 5 = high)", y = NULL) +
+  theme_minimal(base_size = 18) +
+  theme(panel.grid.major.y = element_blank())
+```
+
+**Interpretation:** Courtesy and helpfulness had the highest item means; professionalism and availability were lower, though still favorable. These are descriptive ratings, not proof of causal effects.
+
+## Service awareness
+
+### Awareness did not always translate into use
+
+The chart demonstrates services with different use patterns. Percentages are taken from the reported R5 frequency table; status categories follow the assignment's recoding which was used, aware/not used, and unaware.
+
+```{r}
+#| label: awareness-chart
+#| fig-cap: "Selected services: member awareness and use (percent)"
+#| fig-width: 10
+#| fig-height: 6
+
+ggplot(awareness, aes(percent, fct_rev(service), fill = status)) +
+  geom_col(position = "stack", width = .72) +
+  scale_x_continuous(labels = label_percent(scale = 1), limits = c(0, 100), breaks = seq(0, 100, 20)) +
+  scale_fill_manual(values = c("Aware and used" = "seagreen", "Aware, not used" = "#a13c65", "Unaware" = "#d9dce2")) +
+  labs(x = "Respondents (%)", y = NULL, fill = NULL) +
+  theme_minimal(base_size = 16) +
+  theme(panel.grid.major.y = element_blank(), legend.position = "bottom")
+```
+
+> - 43.8% reported using the Master credit card.
+>
+> - 81.2% were aware of signature loans but had not used them.
+>
+> - 53.9% were unaware of share-collateralized loans.
+>
+> - Other services appear in the full analysis table above.
+
+## Residence comparisons
+
+### Most tested differences were not statistically clear
+
+For employee proficiency, the headquarters-area mean was **4.28** (*n* = 57) and the outside-area mean was **4.14** (*n* = 71); the difference was not statistically significant, *p* = .196.
+
+For the reported operational ratings, most residence comparisons were also not significant. One item, simplicity of loan applications (q34), differed: **3.28** in the headquarters group versus **3.61** outside, *p* = .025. Interpret this single comparison cautiously because multiple items were tested.
+
+## Hypothesis results
+
+### H1 showed differences; H2 did not
+
+```{r}
+#| label: hypothesis-table
+
+tribble(
+  ~hypothesis, ~result, ~evidence, ~interpretation,
+  "H1: regular-share awareness/use and member needs", "Evidence of group differences", "One-way ANOVA: F(2, 125) = 4.63, p = .0115", "Mean needs-met rating was 3.08 among respondents unaware of the account, compared with 3.63 among aware users and 3.72 among aware non-users.",
+  "H2: loan-rate opinion versus rate comparison", "No statistically clear difference", "Paired t-test: t(106) = 0.60, p = .549", "The two aligned ratings did not differ detectably in this sample."
+) |>
+  gt() |>
+  tab_options(table.font.size = px(18), data_row.padding = px(10))
+```
+
+**H1 nuance:** The omnibus ANOVA indicates at least one group mean differs. No post-hoc comparisons were reported in the source table, so this presentation does not claim which specific pairs differ.
+
+## Takeaways
+
+### Turn awareness into clear next steps
+
+::: incremental
+- **Protect the service strength:** Employee courtesy and helpfulness are relative strengths in the member ratings.
+- **Clarify underused services:** High awareness but low use of signature loans suggests an opportunity to investigate eligibility, relevance, and member barriers before changing promotion.
+- **Prioritize awareness gaps:** Share-collateralized loans and IRA loans showed notable unawareness in the reported frequency table.
+- **Investigate the q34 difference:** Ask whether the perceived simplicity of applications reflects a process issue, different member needs, or chance variation.
+:::
+
+These are follow-up questions and testable actions, not causal conclusions from the survey alone.
+
+## Limitations and next analysis
+
+### Keep the findings in context
+
+- The analyzed case sample is only from one credit union and it may not accuratley represent other institutions.
+- Awareness/use percentages are descriptive and do not explain why a member did or did not use a service.
+- The reported H1 test is omnibus; pairwise follow-up tests were not included in the source output.
+- Multiple residence comparisons raise the chance of a false-positive finding; treat q34's *p* = .025 as exploratory.
+
+## Sources and appendix
+
+### Reproducible project materials
+
+- Case 31: Employees Federal Credit Union narrative and survey dataset, course materials.
+- Gabriela Raygoza Quintero, **IC10-2-2: Data Analysis Table — Research Questions with Case 31**, rendered November 29, 2026. Reported sample statistics and tests summarized in this deck.
+- R and Quarto workflow. The charts in this presentation are regenerated from the values reported in the analysis table.
+
+<!-- -->
+
+- [Case 31 report](case31/Master%20Case%2031.html)
+- [Data dictionary](case31/Master%20Case%2031.html#create-a-data-dictionary)
+- [Selected analysis table](case31/IC10-2-2_Data%20Analysis%20Table.html)
+- [Portfolio home](index.html)

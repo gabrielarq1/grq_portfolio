@@ -1,0 +1,30 @@
+project:
+  type: website
+
+website:
+  title: "Gabriela Raygoza Quintero"
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Strategic Marketing"
+        href: strategic-marketing.qmd
+      - text: "Marketing Analytics"
+        menu:
+          - text: "Projects"
+            href: marketing-analytics.qmd
+          - text: "Website Traffic Analytics"
+            href: website-analytics.qmd
+          - text: "Case 31 RevealJS Presentation"
+            href: case31-presentation.qmd
+      - text: "Résumé"
+        href: resume.qmd
+
+
+format:
+  html:
+    theme: [flatly, theme.scss]
+    toc: true
+    include-in-header: includes/gtm-head.html      # Injects GTM script into <head>
+    include-before-body: includes/gtm-body.html    # Injects GTM noscript immediately after <body> opens
+

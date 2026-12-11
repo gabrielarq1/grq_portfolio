@@ -1,0 +1,100 @@
+[
+  {
+    "objectID": "case31-presentation.html#at-a-glance",
+    "href": "case31-presentation.html#at-a-glance",
+    "title": "Case 31: Understanding Credit Union Members",
+    "section": "At a glance",
+    "text": "At a glance\nEmployees Federal Credit Union | Case 31\nBusiness question: What does a member survey suggest about service awareness, employee service, and member needs?\nData: Case 31 survey; the analysis tables report up to 128 respondents for the measures shown.\nAnalysis: Descriptive summaries, scale reliability, group comparisons, and hypothesis tests.\n\nPortfolio case study based on the student’s IBM 6500 Case 31 analysis. Findings below are reported in the November 29, 2026 analysis-table HTML."
+  },
+  {
+    "objectID": "case31-presentation.html#questions-and-analysis-plan",
+    "href": "case31-presentation.html#questions-and-analysis-plan",
+    "title": "Case 31: Understanding Credit Union Members",
+    "section": "Questions and analysis plan",
+    "text": "Questions and analysis plan\nWhat did the survey analysis examine?\n\nR3: How do members rate employee courtesy, helpfulness, professionalism, and availability?\nR4: Do selected employee or operations ratings differ by residence near headquarters?\nR5: How aware are members of the credit union’s services, and which do they use?\nH1: Does perceived service fit vary by awareness/use of regular share accounts?\nH2: Do two ratings of credit-union loan rates differ?"
+  },
+  {
+    "objectID": "case31-presentation.html#data-and-preparation",
+    "href": "case31-presentation.html#data-and-preparation",
+    "title": "Case 31: Understanding Credit Union Members",
+    "section": "Data and preparation",
+    "text": "Data and preparation\nBuilding an analysis-ready survey file\nThe source analysis imported the Case 31 SPSS survey and prepared analysis variables for interpretation.\n\n\nPreparation decisions\n\nRecode special “No Opinion” responses as missing for the specified ratings.\nReverse-code selected items so score direction is consistent.\nGroup residence as headquarters area or outside headquarters area.\nCalculate the four-item employee proficiency mean.\n\n\nMeasures used here\n\nEmployee ratings: q3–q6.\nService awareness/use: q13–q26.\nResidence group: q38.\nMember needs: q33.\nLoan-rate opinion and comparison: q8 and q30."
+  },
+  {
+    "objectID": "case31-presentation.html#employee-service",
+    "href": "case31-presentation.html#employee-service",
+    "title": "Case 31: Understanding Credit Union Members",
+    "section": "Employee service",
+    "text": "Employee service\nMembers rated employees favorably\nThe four employee proficiency items formed a consistent scale (Cronbach’s α = 0.87; n = 128). The composite mean was 4.21/5 (SD = 0.59), above the neutral midpoint of 3, t(127) = 22.95, p &lt; .001.\n\nMember ratings of employee proficiency items (1 to 5 scale)Interpretation: Courtesy and helpfulness had the highest item means; professionalism and availability were lower, though still favorable. These are descriptive ratings, not proof of causal effects."
+  },
+  {
+    "objectID": "case31-presentation.html#service-awareness",
+    "href": "case31-presentation.html#service-awareness",
+    "title": "Case 31: Understanding Credit Union Members",
+    "section": "Service awareness",
+    "text": "Service awareness\nAwareness did not always translate into use\nThe chart highlights services with different awareness/use patterns. Percentages are taken from the reported R5 frequency table; status categories follow the assignment’s recoding (used, aware/not used, unaware).\n\nSelected services: member awareness and use (percent)Examples: 43.8% reported using the Master credit card; 81.2% were aware of signature loans but had not used them; 53.9% were unaware of share-collateralized loans. (Other services appear in the full analysis table.)"
+  },
+  {
+    "objectID": "case31-presentation.html#residence-comparisons",
+    "href": "case31-presentation.html#residence-comparisons",
+    "title": "Case 31: Understanding Credit Union Members",
+    "section": "Residence comparisons",
+    "text": "Residence comparisons\nMost tested differences were not statistically clear\nFor employee proficiency, the headquarters-area mean was 4.28 (n = 57) and the outside-area mean was 4.14 (n = 71); the difference was not statistically significant, p = .196.\nFor the reported operational ratings, most residence comparisons were also not significant. One item, simplicity of loan applications (q34), differed: 3.28 in the headquarters group versus 3.61 outside, p = .025. Interpret this single comparison cautiously because multiple items were tested."
+  },
+  {
+    "objectID": "case31-presentation.html#hypothesis-results",
+    "href": "case31-presentation.html#hypothesis-results",
+    "title": "Case 31: Understanding Credit Union Members",
+    "section": "Hypothesis results",
+    "text": "Hypothesis results\nH1 showed differences; H2 did not\n\n\n\n\n\n\n\n\nhypothesis\nresult\nevidence\ninterpretation\n\n\n\n\nH1: regular-share awareness/use and member needs\nEvidence of group differences\nOne-way ANOVA: F(2, 125) = 4.63, p = .0115\nMean needs-met rating was 3.08 among respondents unaware of the account, compared with 3.63 among aware users and 3.72 among aware non-users.\n\n\nH2: loan-rate opinion versus rate comparison\nNo statistically clear difference\nPaired t-test: t(106) = 0.60, p = .549\nThe two aligned ratings did not differ detectably in this sample.\n\n\n\n\n\n\n\nH1 nuance: The omnibus ANOVA indicates at least one group mean differs. No post-hoc comparisons were reported in the source table, so this presentation does not claim which specific pairs differ."
+  },
+  {
+    "objectID": "case31-presentation.html#managerial-takeaways",
+    "href": "case31-presentation.html#managerial-takeaways",
+    "title": "Case 31: Understanding Credit Union Members",
+    "section": "Managerial takeaways",
+    "text": "Managerial takeaways\nTurn awareness into clear next steps\n\nProtect the service strength: Employee courtesy and helpfulness are relative strengths in the member ratings.\nClarify underused services: High awareness but low use of signature loans suggests an opportunity to investigate eligibility, relevance, and member barriers before changing promotion.\nPrioritize awareness gaps: Share-collateralized loans and IRA loans showed notable unawareness in the reported frequency table.\nInvestigate the q34 difference: Ask whether the perceived simplicity of applications reflects a process issue, different member needs, or chance variation.\n\nThese are follow-up questions and testable actions, not causal conclusions from the survey alone."
+  },
+  {
+    "objectID": "case31-presentation.html#limitations-and-next-analysis",
+    "href": "case31-presentation.html#limitations-and-next-analysis",
+    "title": "Case 31: Understanding Credit Union Members",
+    "section": "Limitations and next analysis",
+    "text": "Limitations and next analysis\nKeep the findings in context\n\nThe analyzed case sample is modest and comes from one credit union; it may not represent other institutions.\nAwareness/use percentages are descriptive and do not explain why a member did or did not use a service.\nThe reported H1 test is omnibus; pairwise follow-up tests were not included in the source output.\nMultiple residence comparisons raise the chance of a false-positive finding; treat q34’s p = .025 as exploratory.\nConfirm final interpretations against the instructor-graded Case 31 reports before publishing; this draft uses the existing IC10-2-2 HTML results."
+  },
+  {
+    "objectID": "case31-presentation.html#sources-and-appendix",
+    "href": "case31-presentation.html#sources-and-appendix",
+    "title": "Case 31: Understanding Credit Union Members",
+    "section": "Sources and appendix",
+    "text": "Sources and appendix\nReproducible project materials\n\nCase 31: Employees Federal Credit Union narrative and survey dataset, course materials.\nGabriela Raygoza Quintero, IC10-2-2: Data Analysis Table — Research Questions with Case 31, rendered November 29, 2026. Reported sample statistics and tests summarized in this deck.\nR and Quarto workflow; charts in this presentation are regenerated from the values reported in the analysis table.\n\nLocal source file: Case31/IC10-2-2_Data Analysis Table.qmd and its rendered HTML.\nAppendix links to add before publishing: [Case31 report] [Data dictionary] [Selected analysis table] [Portfolio home]\n\nReplace appendix placeholders with public, working links. Do not publish the raw survey file or any respondent-level information."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hello, I’m Gabriela Raygoza Quintero!",
+    "section": "",
+    "text": "I hold a Bachelor of Arts in Spanish from California State University, San Marcos."
+  },
+  {
+    "objectID": "index.html#what-i-bring",
+    "href": "index.html#what-i-bring",
+    "title": "Hello, I’m Gabriela Raygoza Quintero!",
+    "section": "What I Bring",
+    "text": "What I Bring\n\nCustomer engagement: Retail and credit union experience answering customer questions, recommending relevant products or services, and supporting loyalty or membership engagement.\nMarketing and analytics tools: Graduate coursework and projects using R, SQL, BigQuery, Quarto, Google Analytics, and Qualtrics; Google Analytics and digital advertising credentials.\nBilingual communication and outreach: English and Spanish customer support, plus campus outreach, presentations, event promotion, and student support.\nTools: RStudio, Quarto, SQL, BigQuery, Google Analytics, and Qualtrics."
+  },
+  {
+    "objectID": "index.html#featured-work",
+    "href": "index.html#featured-work",
+    "title": "Hello, I’m Gabriela Raygoza Quintero!",
+    "section": "Featured Work",
+    "text": "Featured Work\nExplore selected work in Marketing Analytics and Strategic Marketing, including customer research, SEO analysis, and campaign insights. My resume includes experience and education."
+  },
+  {
+    "objectID": "index.html#lets-connect",
+    "href": "index.html#lets-connect",
+    "title": "Hello, I’m Gabriela Raygoza Quintero!",
+    "section": "Let’s Connect",
+    "text": "Let’s Connect\nYou can email me or connect on LinkedIn.\n\nWelcome to my portfolio."
+  }
+]

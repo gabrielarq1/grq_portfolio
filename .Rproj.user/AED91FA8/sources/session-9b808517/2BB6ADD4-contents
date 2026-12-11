@@ -1,0 +1,99 @@
+---
+name: Gabriela
+surname: Raygoza Quintero
+position: Digital Marketing Graduate Student | Bilingual Marketing Professional
+phone: +1 (909) 546-9672
+email: g.raygozaquintero@gmail.com
+linkedin: gxbrielxrq
+date: December 2026
+output:
+  vitae::latexcv:
+    theme: classic
+bibliography: {}
+nocite: '@'
+csl: C:/Users/grayg/AppData/Local/R/win-library/4.5/vitae/vitae.csl
+
+---
+
+
+
+# Professional Summary
+
+Digital Marketing graduate student at California State Polytechnic University, Pomona, and emerging bilingual marketing professional. Passionate about community empowerment, inclusive marketing, and building meaningful connections with diverse audiences. Brings experience in digital outreach, event support, customer engagement, and student services.
+
+# Skills
+
+- **Marketing:** Digital marketing, email marketing, social media marketing, marketing material creation, event planning\
+- **Tools & Technologies:** HTML, Quarto, R, RStudio, Microsoft Office, POS\
+- **Languages:** English and Spanish
+
+# Education
+
+\cvevent{August 2026 – 2027}{Master of Science, Digital Marketing}{Singelyn Graduate School of Business- California State Polytechnic University, Pomona}{\empty}
+\cvevent{August 2021 – May 2026}{Bachelor of Arts}{College of Humanities, Arts, Behavioral and Social Sciences- California State University, San Marcos}{\empty}
+
+# Work Experience
+
+\cvevent{November 2023 – Present}{Prestige Beauty Advisor}{Ulta Beauty\empty}{\begin{minipage}{0.7\textwidth}%
+\begin{itemize}%
+\item Ranked among the store's top five associates year to date for credit performance, loyalty conversion, and customer service metrics.%
+\item Maintained 100% data capture accuracy for customer email, address, and birthday enrollment.%
+\item Used bilingual English and Spanish communication to engage bicultural consumers; collaborated with teammates and mentored new associates.%
+\end{itemize}%
+\end{minipage}}
+\cvevent{July 2026 – October 2026}{Temporary Personal Account Advisor}{Chaffey Federal Credit Union\empty}{\begin{minipage}{0.7\textwidth}%
+\begin{itemize}%
+\item Provided bilingual transaction support and cross-sold products, answering member questions about certificates of deposit and share accounts.%
+\item Scheduled membership appointments and helped members with online and mobile banking; identified referral and cross-promotion opportunities.%
+\item Processed deposits, withdrawals, cashier's checks, and account transfers while protecting confidential member information.%
+\end{itemize}%
+\end{minipage}}
+\cvevent{March 2025 – May 2026}{Program \& Technology Support Assistant}{Project Rebound, California State University, San Marcos\empty}{\begin{minipage}{0.7\textwidth}%
+\begin{itemize}%
+\item Built students' digital literacy through one-to-one guidance in Microsoft 365, Google Workspace, AI tools, file organization, and printing.%
+\item Created RSVP forms, feedback surveys, promotional materials, and a redesigned program brochure to support events and student-focused communication.%
+\item Supported daily program operations, maintained shared spaces, and helped provide a welcoming environment for students and staff.%
+\end{itemize}%
+\end{minipage}}
+\cvevent{March 2024 – March 2025}{Peer Mentor}{Personalized Academic Success Services, California State University, San Marcos\empty}{\begin{minipage}{0.7\textwidth}%
+\begin{itemize}%
+\item Provided one-to-one in-person and online support in fundamental academic skills.%
+\item Represented Personalized Academic Success Services and Readiness & Success Services at campus resource events.%
+\item Presented throughout the academic year and summer to explain available student services.%
+\end{itemize}%
+\end{minipage}}
+\cvevent{May 2023 – May 2024}{Apple Campus Leader}{Apple\empty}{\begin{minipage}{0.7\textwidth}%
+\begin{itemize}%
+\item Led more than 10 virtual and in-person workshops for groups of 20 or more students and faculty on Apple products and software.%
+\item Partnered with campus organizations, faculty, and departments to strengthen Apple visibility and outreach.%
+\item Supported holiday retail operations and developed experience in product positioning, customer engagement, and sales support.%
+\item Represented student perspectives to Apple's Higher Education division, sharing insights on student engagement and campus culture.%
+\end{itemize}%
+\end{minipage}}
+\cvevent{August 2021 – October 2023}{Lead Tour Ambassador}{Recruitment \& Outreach, California State University, San Marcos\empty}{\begin{minipage}{0.7\textwidth}%
+\begin{itemize}%
+\item Guided prospective students around campus and connected them with academic, campus life, and student support resources.%
+\item Presented admissions and walking tours to groups of 50 or more; helped grow annual visitor counts from 5,000 in 2022 to more than 12,000 in 2023.%
+\item Shared weekly department updates with the Tours Coordinator and scheduled and conducted ambassador interviews, growing the team from 5 to 16.%
+\end{itemize}%
+\end{minipage}}
+\cvevent{January 2022 – February 2022}{Outreach Call Center Representative}{California State University, San Marcos\empty}{\begin{minipage}{0.7\textwidth}%
+\begin{itemize}%
+\item Handled inbound and outbound calls to as many as 50 students per day, reminding them about document submissions and deadlines.%
+\item Tracked calls accurately in Microsoft Excel and used university knowledge to resolve student questions.%
+\end{itemize}%
+\end{minipage}}
+\cvevent{August 2022 – December 2022}{Samsung College Program Ambassador}{Youth Marketing Connection (Samsung College Program)\empty}{\begin{minipage}{0.7\textwidth}%
+\begin{itemize}%
+\item Planned on-campus marketing campaigns to increase engagement and drive traffic to Samsung's student platform.%
+\item Demonstrated products and features to more than 50 students, student organizations, and campus departments.%
+\item Created social media content and partnered with campus organizations and student influencers to broaden event reach.%
+\end{itemize}%
+\end{minipage}}
+\cvevent{June 2022 – August 2022}{Fulfillment Center Warehouse Associate}{Amazon\empty}{\begin{minipage}{0.7\textwidth}%
+\begin{itemize}%
+\item Received, organized, and stocked inventory to support efficient storage and access.%
+\item Scanned, prepared, and packed orders for warehouse distribution and shipment.%
+\item Followed safety and production standards while performing physically demanding warehouse work.%
+\end{itemize}%
+\end{minipage}}

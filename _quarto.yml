@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Gabriela Raygoza Quintero"
+  site-url: "https://gabrielarq1.github.io/grq_portfolio/"
+  google-analytics: "G-6YJ34YDB9G"
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Strategic Marketing"
+        href: strategic-marketing.qmd
+      - text: "Marketing Analytics"
+        menu:
+          - text: "Projects"
+            href: marketing-analytics.qmd
+          - text: "Website Traffic Analytics"
+            href: website-analytics.qmd
+          - text: "Case 31 RevealJS Presentation"
+            href: case31-presentation.qmd
+      - text: "Résumé"
+        href: resume.qmd
+
+format:
+  html:
+    theme: [flatly, theme.scss]
+    toc: true

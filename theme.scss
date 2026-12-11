@@ -1,0 +1,87 @@
+/*-------------------------------------------------
+  Generic SCSS Starter
+  Replace the sample values with your own brand
+--------------------------------------------------*/
+
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap');
+
+// ── Brand Palette ────────────────────────────────
+$color-primary:   #7A2E3A;  // deep berry
+$color-secondary: #D98C6A;  // terracotta
+$accent-1:  #B5522F;        // burnt orange links
+$accent-2:  #7F8F6A;        // sage
+$neutral-0: #FFFFFF;
+$neutral-1: #FBF6F0;        // cream background
+$neutral-9: #2B2220;        // soft black text
+
+$font-primary:    'Playfair Display', Georgia, serif;
+$font-secondary:  'Lato', Arial, sans-serif;
+$font-body:       $font-secondary;
+
+// ── Derived / utility variables ─────────────────
+$color-secondary-dark: darken($color-secondary, 10%);
+
+/*-- scss:rules --*/
+
+/* Global body styles */
+body {
+  font-family: $font-body;
+  color: $neutral-9;
+  background-color: $neutral-1;
+  margin: 0;
+  padding: 0;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-primary;
+  font-weight: bold;
+  margin-top: 0;
+}
+
+h1 { color: $color-primary;   }
+h2 { color: $color-secondary-dark; }
+h3 { color: $accent-1;        }
+
+/* Paragraphs */
+p {
+  font-size: 1em;
+  line-height: 1.5;
+  color: $neutral-9;
+}
+
+/* Links */
+a {
+  color: $accent-1;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+/* Code blocks */
+pre code {
+  background: $neutral-9;
+  color: $color-secondary;
+  font-size: 1em;
+  padding: 0.9em 1.1em;
+  border-radius: 5px;
+  border: 2px solid $accent-2;
+  overflow-x: auto;
+}
+
+/* Highlight utility */
+.highlight {
+  background-color: $accent-1;
+  color: $neutral-0;
+  padding: 0.2em 0.4em;
+  border-radius: 0.2em;
+}
+
+/* Example animation (optional) */
+@keyframes progressColor {
+  0%   { background-color: $color-primary;   }
+  100% { background-color: $color-secondary; }
+}

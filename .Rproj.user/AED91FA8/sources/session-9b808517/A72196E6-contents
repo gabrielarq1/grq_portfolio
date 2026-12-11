@@ -1,0 +1,42 @@
+---
+title: "Marketing Analytics"
+---
+
+Below are selected projects that highlight my experience applying marketing analytics to real-world challenges. These projects reflect my ability to combine statistical tools, campaign data, and strategic thinking to inform decisions and drive results.
+
+Whether developing dashboards, analyzing campaign performance, or uncovering insights through SEO and web analytics, each project is rooted in turning complex marketing data into clear, actionable strategies.
+
+## What You’ll Find
+
+- **Campaign Performance Analysis:** Evaluating the effectiveness of digital marketing efforts using data.
+- **Data Visualization:** Turning raw datasets into intuitive dashboards and reports.
+- **Marketing Mix & Attribution:** Exploring how different channels contribute to success.
+- **Customer & Market Insights:** Using analytics to better understand user behavior and optimize experiences.
+
+## IBM 6500 Customer Research: Case 31
+
+In IBM 6500, I worked with a survey research case from data preparation through reliability and factor analysis, measurement model assessment, and hypothesis testing. The work connected research questions to appropriate statistical methods and translated results into findings that a marketing decision-maker can use.
+
+**Methods and skills:** survey data preparation, descriptive analysis, cross-tabulation, reliability assessment, exploratory and confirmatory factor analysis, structural equation modeling, and business-focused interpretation.
+
+**Project takeaway:** a sound recommendation begins with a clearly defined research question, defensible measures, and an analysis method matched to the question.
+
+## Website Traffic Analytics
+
+The companion [Website Analytics](website-analytics.qmd) report explains how I would evaluate portfolio traffic in GA4, including acquisition channels, engagement, and the actions visitors take after arriving. Replace the example framework with observations from the GA4 property before publishing.
+
+## RevealJS Presentation
+
+The [Case 31 Presentation](case31-presentation.qmd) summarizes the customer research question, methods, findings, and recommendations for a managerial audience. It includes reproducible visuals and an executive summary of the reported analysis.
+
+------------------------------------------------------------------------
+
+## [TBFI](https://www.tarkingtoninstitute.org/): AI-Assisted Evidence Synthesis for Marketing Decisions
+
+> ### Culminating Experience Project: Research Preparation {#sec-culminating-experience-project-research-preparation}
+>
+> This ongoing capstone project is focused on developing an AI-assisted workflow to organize and evaluate published marketing research for the Tarkington Business Futures Institute (TBFI). My assigned area is Analytic Objective 2: testing whether AI can map study outcomes to the categories used in a marketing meta-analysis. This semester, my work has focused on learning the research workflow and developing the evaluation approach; the full analysis and client recommendations are still in progress.
+
+In a related course lab, I used an AI assistant to code six effects from one published study, then checked its output against the article and coding framework. Comparing the AI-assisted entries with my own review, 43 of 114 fields matched exactly. My source check caught a reliability value being carried over from a different study. This reinforced the need to verify each coded value against the exact study and measure, and to record “not reported” rather than infer missing information.
+
+**Skills practiced:** AI-assisted evidence checking, outcome coding, source verification, codebook use, and evaluation planning.

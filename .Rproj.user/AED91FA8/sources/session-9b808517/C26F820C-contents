@@ -1,0 +1,36 @@
+---
+title: "Website Traffic Analytics"
+subtitle: "A GA4 measurement plan for my professional portfolio"
+---
+
+## Business question
+
+Is the portfolio attracting the intended professional audience, and which content helps visitors understand my skills and experience?
+
+## Measurement objectives
+
+1.  Understand how visitors arrive at the site by source, medium, and campaign.
+2.  Identify which portfolio pages attract engaged visits.
+3.  See whether visitors continue from the home page to project and resume pages.
+4.  Use evidence to improve content, navigation, and calls to action.
+
+## Measures to report
+
+| Objective | GA4 dimensions and measures | Possible action |
+|----|----|----|
+| Acquisition | Session source/medium, sessions, new users | Improve the channels and referrals that bring relevant visitors. |
+| Engagement | Landing page, engaged sessions, engagement rate, average engagement time | Refine pages that attract visits but do not hold attention. |
+| Content interest | Page path/title, views, views per active user | Feature the projects visitors choose to explore. |
+| Navigation | Event name, page referrer, outbound clicks, key events (when configured) | Make the next useful step clear and measure contact or resume actions. |
+
+## Audience and method
+
+The intended audience is a prospective employer, recruiter, or collaborator. Use the GA4 property connected to the published portfolio and select a stated reporting period. Compare acquisition and engagement across the same period; document the date range, property, filters, and any consent or tracking limitations. Avoid treating a small number of visits as a stable trend.
+
+## Findings and recommendations
+
+> **The property has no usable data, therefore this page is strictly a measurement plan until sufficient data is collected.**
+
+## Reproducibility note
+
+Report will be updated with the GA4 data collected once available.

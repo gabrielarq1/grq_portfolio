@@ -1,0 +1,145 @@
+---
+name: Gabriela
+surname: Raygoza Quintero
+position: "Digital Marketing Graduate Student | Bilingual Marketing Professional"
+phone: "+1 (909) 546-9672"
+email: "g.raygozaquintero@gmail.com"
+linkedin: gxbrielxrq
+date: "`r format(Sys.time(), '%B %Y')`"
+output:
+  vitae::latexcv:
+    theme: classic
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+
+if (!requireNamespace("vitae", quietly = TRUE)) {
+  install.packages("vitae")
+}
+if (!requireNamespace("tibble", quietly = TRUE)) {
+  install.packages("tibble")
+}
+if (!requireNamespace("tinytex", quietly = TRUE)) {
+  install.packages("tinytex")
+}
+
+if (Sys.which("pdflatex") == "" && !tinytex::is_tinytex()) {
+  message("TinyTeX not found; installing it now.")
+  tinytex::install_tinytex()
+} else {
+  message("LaTeX is present; no installation needed.")
+}
+
+library(vitae)
+library(tibble)
+library(dplyr)
+```
+
+# Professional Summary
+
+Digital Marketing graduate student at California State Polytechnic University, Pomona, and emerging bilingual marketing professional. Passionate about community empowerment, inclusive marketing, and building meaningful connections with diverse audiences. Brings experience in digital outreach, event support, customer engagement, and student services.
+
+# Skills
+
+- **Marketing:** Digital marketing, email marketing, social media marketing, marketing material creation, event planning\
+- **Tools & Technologies:** HTML, Quarto, R, RStudio, Microsoft Office, POS\
+- **Languages:** English and Spanish
+
+# Education
+
+```{r}
+tribble(
+  ~Degree, ~Year, ~College, ~Institution,
+  "Master of Science, Digital Marketing", "August 2026 – 2027", "Singelyn Graduate School of Business", "California State Polytechnic University, Pomona",
+  "Bachelor of Arts", "August 2021 – May 2026", "College of Humanities, Arts, Behavioral and Social Sciences", "California State University, San Marcos"
+) %>%
+  detailed_entries(Degree, Year, College, Institution)
+```
+
+# Work Experience
+
+```{r}
+tribble(
+  ~Years, ~Company, ~Duties, ~Title,
+
+  "November 2023 – Present", "Ulta Beauty",
+  list(
+    "Ranked among the store's top five associates year to date for credit performance, loyalty conversion, and customer service metrics.",
+    "Maintained 100 percent data capture accuracy for customer email, address, and birthday enrollment.",
+    "Used bilingual English and Spanish communication to engage bicultural consumers; collaborated with teammates and mentored new associates."
+  ),
+  "Prestige Beauty Advisor",
+
+  "July 2026 – October 2026", "Chaffey Federal Credit Union",
+  list(
+    "Provided bilingual transaction support and cross-sold products, answering member questions about certificates of deposit and share accounts.",
+    "Scheduled membership appointments and helped members with online and mobile banking; identified referral and cross-promotion opportunities.",
+    "Processed deposits, withdrawals, cashier's checks, and account transfers while protecting confidential member information."
+  ),
+  "Temporary Personal Account Advisor",
+
+  "March 2025 – May 2026", "Project Rebound, California State University, San Marcos",
+  list(
+    "Built students' digital literacy through one-to-one guidance in Microsoft 365, Google Workspace, AI tools, file organization, and printing.",
+    "Created RSVP forms, feedback surveys, promotional materials, and a redesigned program brochure to support events and student-focused communication.",
+    "Supported daily program operations, maintained shared spaces, and helped provide a welcoming environment for students and staff."
+  ),
+  "Program and Technology Support Assistant",
+
+  "March 2024 – March 2025", "Personalized Academic Success Services, California State University, San Marcos",
+  list(
+    "Provided one-to-one in-person and online support in fundamental academic skills.",
+    "Represented Personalized Academic Success Services and Readiness and Success Services at campus resource events.",
+    "Presented throughout the academic year and summer to explain available student services."
+  ),
+  "Peer Mentor",
+
+  "May 2023 – May 2024", "Apple",
+  list(
+    "Led more than 10 virtual and in-person workshops for groups of 20 or more students and faculty on Apple products and software.",
+    "Partnered with campus organizations, faculty, and departments to strengthen Apple visibility and outreach.",
+    "Supported holiday retail operations and developed experience in product positioning, customer engagement, and sales support.",
+    "Represented student perspectives to Apple's Higher Education division, sharing insights on student engagement and campus culture."
+  ),
+  "Apple Campus Leader",
+
+  "August 2021 – October 2023", "Recruitment & Outreach, California State University, San Marcos",
+  list(
+    "Guided prospective students around campus and connected them with academic, campus life, and student support resources.",
+    "Presented admissions and walking tours to groups of 50 or more; helped grow annual visitor counts from 5,000 in 2022 to more than 12,000 in 2023.",
+    "Shared weekly department updates with the Tours Coordinator and scheduled and conducted ambassador interviews, growing the team from 5 to 16."
+  ),
+  "Lead Tour Ambassador",
+
+  "January 2022 – February 2022", "California State University, San Marcos",
+  list(
+    "Handled inbound and outbound calls to as many as 50 students per day, reminding them about document submissions and deadlines.",
+    "Tracked calls accurately in Microsoft Excel and used university knowledge to resolve student questions."
+  ),
+  "Outreach Call Center Representative",
+
+  "August 2022 – December 2022", "Youth Marketing Connection (Samsung College Program)",
+  list(
+    "Planned on-campus marketing campaigns to increase engagement and drive traffic to Samsung's student platform.",
+    "Demonstrated products and features to more than 50 students, student organizations, and campus departments.",
+    "Created social media content and partnered with campus organizations and student influencers to broaden event reach."
+  ),
+  "Samsung College Program Ambassador",
+
+  "June 2022 – August 2022", "Amazon",
+  list(
+    "Received, organized, and stocked inventory to support efficient storage and access.",
+    "Scanned, prepared, and packed orders for warehouse distribution and shipment.",
+    "Followed safety and production standards while performing physically demanding warehouse work."
+  ),
+  "Fulfillment Center Warehouse Associate"
+
+) %>%
+  detailed_entries(
+    what = Title,
+    when = Years,
+    with = Company,
+    why = Duties
+  )
+```

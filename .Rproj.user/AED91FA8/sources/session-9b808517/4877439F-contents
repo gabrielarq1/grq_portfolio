@@ -1,0 +1,36 @@
+---
+title: "Hello, I'm Gabriela Raygoza Quintero!"
+---
+
+::::: columns
+::: {.column width="30%"}
+![](images/headshot.png){style="border-radius: 50%;"}
+:::
+
+::: {.column width="70%" style="padding-left: 3rem;"}
+I'm a Digital Marketing Graduate student at Cal Poly Pomona with a passion for building community through strategic and creative communication.
+
+I bring together customer insight, thoughtful storytelling, and marketing analytics to help teams understand their audiences and make better decisions. My work spans survey research, campaign performance, SEO, and data visualization.
+:::
+:::::
+
+I hold a Bachelor of Arts in Spanish from California State University, San Marcos.
+
+## What I Bring
+
+- **Customer engagement:** Retail and credit union experience answering customer questions, recommending relevant products or services, and supporting loyalty or membership engagement.
+- **Marketing and analytics tools:** Graduate coursework and projects using R, SQL, BigQuery, Quarto, Google Analytics, and Qualtrics; Google Analytics and digital advertising credentials.
+- **Bilingual communication and outreach:** English and Spanish customer support, plus campus outreach, presentations, event promotion, and student support.
+- **Tools:** RStudio, Quarto, SQL, BigQuery, Google Analytics, and Qualtrics.
+
+## Featured Work
+
+Explore selected work in [Marketing Analytics](marketing-analytics.qmd) and [Strategic Marketing](strategic-marketing.qmd), including customer research, SEO analysis, and campaign insights. My [resume](resume.qmd) includes experience and education.
+
+## Let's Connect
+
+You can [email me](mailto:g.raygozaquintero@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/gxbrielxrq/).
+
+------------------------------------------------------------------------
+
+*Welcome to my portfolio.*
